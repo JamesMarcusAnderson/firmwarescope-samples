@@ -1,0 +1,1166 @@
+{
+  "file": "alpine-minirootfs-3.21.10-x86_64.tar",
+  "tool": {
+    "name": "firmwarescope",
+    "version": "1.0.0"
+  },
+  "scanned_at": "2026-12-02T07:09:08Z",
+  "identify": {
+    "format": "raw",
+    "chip_markers": [],
+    "size": 8089600,
+    "marker_scan_bytes": 65536
+  },
+  "limits": [
+    "No filesystem extraction: compressed or packed parts of the image (SquashFS, gzip, xz, \u2026) are identified, not unpacked, so components inside them are only visible if their strings or banners leak into the raw image.",
+    "The SBOM is component-fingerprint-based: it lists components found via ELF dynamic-section libraries and version-banner strings. It is not a full inventory of an extracted filesystem.",
+    "CVE findings are version matches against public NVD data. A CVE listed for a component version means that version is recorded as affected; it does not prove the vulnerable code path is reachable in this firmware.",
+    "Pattern findings are string matches. Every finding shows its evidence \u2014 check the evidence in context before acting.",
+    "Chip markers are searched in the first 64 KiB only; the window actually scanned is reported in the output."
+  ],
+  "sections": null,
+  "strings_found": 95978,
+  "strings": [
+    {
+      "offset": 100,
+      "string": "0000755"
+    },
+    {
+      "offset": 108,
+      "string": "0000000"
+    },
+    {
+      "offset": 116,
+      "string": "0000000"
+    },
+    {
+      "offset": 124,
+      "string": "00000000000"
+    },
+    {
+      "offset": 136,
+      "string": "15273045773"
+    },
+    {
+      "offset": 148,
+      "string": "006116"
+    },
+    {
+      "offset": 257,
+      "string": "ustar  "
+    },
+    {
+      "offset": 512,
+      "string": "./sys/"
+    },
+    {
+      "offset": 612,
+      "string": "0000755"
+    },
+    {
+      "offset": 620,
+      "string": "0000000"
+    },
+    {
+      "offset": 628,
+      "string": "0000000"
+    },
+    {
+      "offset": 636,
+      "string": "00000000000"
+    },
+    {
+      "offset": 648,
+      "string": "15273045773"
+    },
+    {
+      "offset": 660,
+      "string": "006734"
+    },
+    {
+      "offset": 769,
+      "string": "ustar  "
+    },
+    {
+      "offset": 1024,
+      "string": "./srv/"
+    },
+    {
+      "offset": 1124,
+      "string": "0000755"
+    },
+    {
+      "offset": 1132,
+      "string": "0000000"
+    },
+    {
+      "offset": 1140,
+      "string": "0000000"
+    },
+    {
+      "offset": 1148,
+      "string": "00000000000"
+    },
+    {
+      "offset": 1160,
+      "string": "15273045773"
+    },
+    {
+      "offset": 1172,
+      "string": "006730"
+    },
+    {
+      "offset": 1281,
+      "string": "ustar  "
+    },
+    {
+      "offset": 1536,
+      "string": "./run/"
+    },
+    {
+      "offset": 1636,
+      "string": "0000755"
+    },
+    {
+      "offset": 1644,
+      "string": "0000000"
+    },
+    {
+      "offset": 1652,
+      "string": "0000000"
+    },
+    {
+      "offset": 1660,
+      "string": "00000000000"
+    },
+    {
+      "offset": 1672,
+      "string": "15273045773"
+    },
+    {
+      "offset": 1684,
+      "string": "006722"
+    },
+    {
+      "offset": 1793,
+      "string": "ustar  "
+    },
+    {
+      "offset": 2048,
+      "string": "./run/lock/"
+    },
+    {
+      "offset": 2148,
+      "string": "0000755"
+    },
+    {
+      "offset": 2156,
+      "string": "0000000"
+    },
+    {
+      "offset": 2164,
+      "string": "0000000"
+    },
+    {
+      "offset": 2172,
+      "string": "00000000000"
+    },
+    {
+      "offset": 2184,
+      "string": "15273045773"
+    },
+    {
+      "offset": 2196,
+      "string": "007652"
+    },
+    {
+      "offset": 2305,
+      "string": "ustar  "
+    },
+    {
+      "offset": 2560,
+      "string": "./root/"
+    },
+    {
+      "offset": 2660,
+      "string": "0000700"
+    },
+    {
+      "offset": 2668,
+      "string": "0000000"
+    },
+    {
+      "offset": 2676,
+      "string": "0000000"
+    },
+    {
+      "offset": 2684,
+      "string": "00000000000"
+    },
+    {
+      "offset": 2696,
+      "string": "15273045773"
+    },
+    {
+      "offset": 2708,
+      "string": "007067"
+    },
+    {
+      "offset": 2817,
+      "string": "ustar  "
+    },
+    {
+      "offset": 3072,
+      "string": "./opt/"
+    },
+    {
+      "offset": 3172,
+      "string": "0000755"
+    },
+    {
+      "offset": 3180,
+      "string": "0000000"
+    },
+    {
+      "offset": 3188,
+      "string": "0000000"
+    },
+    {
+      "offset": 3196,
+      "string": "00000000000"
+    },
+    {
+      "offset": 3208,
+      "string": "15273045773"
+    },
+    {
+      "offset": 3220,
+      "string": "006720"
+    },
+    {
+      "offset": 3329,
+      "string": "ustar  "
+    },
+    {
+      "offset": 3584,
+      "string": "./mnt/"
+    },
+    {
+      "offset": 3684,
+      "string": "0000755"
+    },
+    {
+      "offset": 3692,
+      "string": "0000000"
+    },
+    {
+      "offset": 3700,
+      "string": "0000000"
+    },
+    {
+      "offset": 3708,
+      "string": "00000000000"
+    },
+    {
+      "offset": 3720,
+      "string": "15273045773"
+    },
+    {
+      "offset": 3732,
+      "string": "006714"
+    },
+    {
+      "offset": 3841,
+      "string": "ustar  "
+    },
+    {
+      "offset": 4096,
+      "string": "./media/"
+    },
+    {
+      "offset": 4196,
+      "string": "0000755"
+    },
+    {
+      "offset": 4204,
+      "string": "0000000"
+    },
+    {
+      "offset": 4212,
+      "string": "0000000"
+    },
+    {
+      "offset": 4220,
+      "string": "00000000000"
+    },
+    {
+      "offset": 4232,
+      "string": "15273045773"
+    },
+    {
+      "offset": 4244,
+      "string": "007175"
+    },
+    {
+      "offset": 4353,
+      "string": "ustar  "
+    },
+    {
+      "offset": 4608,
+      "string": "./media/usb/"
+    },
+    {
+      "offset": 4708,
+      "string": "0000755"
+    },
+    {
+      "offset": 4716,
+      "string": "0000000"
+    },
+    {
+      "offset": 4724,
+      "string": "0000000"
+    },
+    {
+      "offset": 4732,
+      "string": "00000000000"
+    },
+    {
+      "offset": 4744,
+      "string": "15273045773"
+    },
+    {
+      "offset": 4756,
+      "string": "007766"
+    },
+    {
+      "offset": 4865,
+      "string": "ustar  "
+    },
+    {
+      "offset": 5120,
+      "string": "./media/floppy/"
+    },
+    {
+      "offset": 5220,
+      "string": "0000755"
+    },
+    {
+      "offset": 5228,
+      "string": "0000000"
+    },
+    {
+      "offset": 5236,
+      "string": "0000000"
+    },
+    {
+      "offset": 5244,
+      "string": "00000000000"
+    },
+    {
+      "offset": 5256,
+      "string": "15273045773"
+    },
+    {
+      "offset": 5268,
+      "string": "010506"
+    },
+    {
+      "offset": 5377,
+      "string": "ustar  "
+    },
+    {
+      "offset": 5632,
+      "string": "./media/cdrom/"
+    },
+    {
+      "offset": 5732,
+      "string": "0000755"
+    },
+    {
+      "offset": 5740,
+      "string": "0000000"
+    },
+    {
+      "offset": 5748,
+      "string": "0000000"
+    },
+    {
+      "offset": 5756,
+      "string": "00000000000"
+    },
+    {
+      "offset": 5768,
+      "string": "15273045773"
+    },
+    {
+      "offset": 5780,
+      "string": "010301"
+    },
+    {
+      "offset": 5889,
+      "string": "ustar  "
+    },
+    {
+      "offset": 6144,
+      "string": "./home/"
+    },
+    {
+      "offset": 6244,
+      "string": "0000755"
+    },
+    {
+      "offset": 6252,
+      "string": "0000000"
+    },
+    {
+      "offset": 6260,
+      "string": "0000000"
+    },
+    {
+      "offset": 6268,
+      "string": "00000000000"
+    },
+    {
+      "offset": 6280,
+      "string": "15273045773"
+    },
+    {
+      "offset": 6292,
+      "string": "007046"
+    },
+    {
+      "offset": 6401,
+      "string": "ustar  "
+    },
+    {
+      "offset": 6656,
+      "string": "./usr/"
+    },
+    {
+      "offset": 6756,
+      "string": "0000755"
+    },
+    {
+      "offset": 6764,
+      "string": "0000000"
+    },
+    {
+      "offset": 6772,
+      "string": "0000000"
+    },
+    {
+      "offset": 6780,
+      "string": "00000000000"
+    },
+    {
+      "offset": 6792,
+      "string": "15273045773"
+    },
+    {
+      "offset": 6804,
+      "string": "006727"
+    },
+    {
+      "offset": 6913,
+      "string": "ustar  "
+    },
+    {
+      "offset": 7168,
+      "string": "./usr/local/"
+    },
+    {
+      "offset": 7268,
+      "string": "0000755"
+    },
+    {
+      "offset": 7276,
+      "string": "0000000"
+    },
+    {
+      "offset": 7284,
+      "string": "0000000"
+    },
+    {
+      "offset": 7292,
+      "string": "00000000000"
+    },
+    {
+      "offset": 7304,
+      "string": "15273045773"
+    },
+    {
+      "offset": 7316,
+      "string": "010021"
+    },
+    {
+      "offset": 7425,
+      "string": "ustar  "
+    },
+    {
+      "offset": 7680,
+      "string": "./usr/local/share/"
+    },
+    {
+      "offset": 7780,
+      "string": "0000755"
+    },
+    {
+      "offset": 7788,
+      "string": "0000000"
+    },
+    {
+      "offset": 7796,
+      "string": "0000000"
+    },
+    {
+      "offset": 7804,
+      "string": "00000000000"
+    },
+    {
+      "offset": 7816,
+      "string": "15273045773"
+    },
+    {
+      "offset": 7828,
+      "string": "011123"
+    },
+    {
+      "offset": 7937,
+      "string": "ustar  "
+    },
+    {
+      "offset": 8192,
+      "string": "./usr/local/lib/"
+    },
+    {
+      "offset": 8292,
+      "string": "0000755"
+    },
+    {
+      "offset": 8300,
+      "string": "0000000"
+    },
+    {
+      "offset": 8308,
+      "string": "0000000"
+    },
+    {
+      "offset": 8316,
+      "string": "00000000000"
+    },
+    {
+      "offset": 8328,
+      "string": "15273045773"
+    },
+    {
+      "offset": 8340,
+      "string": "010567"
+    },
+    {
+      "offset": 8449,
+      "string": "ustar  "
+    },
+    {
+      "offset": 8704,
+      "string": "./usr/local/bin/"
+    },
+    {
+      "offset": 8804,
+      "string": "0000755"
+    },
+    {
+      "offset": 8812,
+      "string": "0000000"
+    },
+    {
+      "offset": 8820,
+      "string": "0000000"
+    },
+    {
+      "offset": 8828,
+      "string": "00000000000"
+    },
+    {
+      "offset": 8840,
+      "string": "15273045773"
+    },
+    {
+      "offset": 8852,
+      "string": "010571"
+    },
+    {
+      "offset": 8961,
+      "string": "ustar  "
+    },
+    {
+      "offset": 9216,
+      "string": "./usr/lib/"
+    },
+    {
+      "offset": 9316,
+      "string": "0000755"
+    },
+    {
+      "offset": 9324,
+      "string": "0000000"
+    },
+    {
+      "offset": 9332,
+      "string": "0000000"
+    },
+    {
+      "offset": 9340,
+      "string": "00000000000"
+    },
+    {
+      "offset": 9352,
+      "string": "15273045773"
+    },
+    {
+      "offset": 9364,
+      "string": "007475"
+    },
+    {
+      "offset": 9473,
+      "string": "ustar  "
+    },
+    {
+      "offset": 9728,
+      "string": "./usr/lib/libapk.so.2.14.0"
+    },
+    {
+      "offset": 9828,
+      "string": "0000755"
+    },
+    {
+      "offset": 9836,
+      "string": "0000000"
+    },
+    {
+      "offset": 9844,
+      "string": "0000000"
+    },
+    {
+      "offset": 9852,
+      "string": "00000547270"
+    },
+    {
+      "offset": 9864,
+      "string": "15272611070"
+    },
+    {
+      "offset": 9876,
+      "string": "012031"
+    },
+    {
+      "offset": 9985,
+      "string": "ustar  "
+    },
+    {
+      "offset": 10984,
+      "string": "a?0!"
+    },
+    {
+      "offset": 13322,
+      "string": "+C3$$"
+    },
+    {
+      "offset": 13349,
+      "string": "q8R-"
+    },
+    {
+      "offset": 13468,
+      "string": "#gM!i#"
+    },
+    {
+      "offset": 13483,
+      "string": "e/c1"
+    },
+    {
+      "offset": 13495,
+      "string": "+=:Hr"
+    },
+    {
+      "offset": 13520,
+      "string": "iEOz"
+    },
+    {
+      "offset": 13636,
+      "string": ">3o*"
+    },
+    {
+      "offset": 13702,
+      "string": "_}oQ"
+    },
+    {
+      "offset": 13715,
+      "string": "@WGL&"
+    },
+    {
+      "offset": 13736,
+      "string": "A-'d"
+    },
+    {
+      "offset": 13742,
+      "string": "Pz#=X"
+    },
+    {
+      "offset": 13755,
+      "string": "1[m)"
+    },
+    {
+      "offset": 14056,
+      "string": "5jrO"
+    },
+    {
+      "offset": 14209,
+      "string": "tr%q"
+    },
+    {
+      "offset": 25313,
+      "string": "_fini"
+    },
+    {
+      "offset": 25319,
+      "string": "_ITM_deregisterTMCloneTable"
+    },
+    {
+      "offset": 25347,
+      "string": "_ITM_registerTMCloneTable"
+    },
+    {
+      "offset": 25373,
+      "string": "__cxa_finalize"
+    },
+    {
+      "offset": 25388,
+      "string": "__deregister_frame_info"
+    },
+    {
+      "offset": 25412,
+      "string": "__register_frame_info"
+    },
+    {
+      "offset": 25434,
+      "string": "apk_array_resize"
+    },
+    {
+      "offset": 25451,
+      "string": "realloc"
+    },
+    {
+      "offset": 25459,
+      "string": "apk_get_build_time"
+    },
+    {
+      "offset": 25478,
+      "string": "getenv"
+    },
+    {
+      "offset": 25485,
+      "string": "strtoull"
+    },
+    {
+      "offset": 25494,
+      "string": "apk_blob_cstr"
+    },
+    {
+      "offset": 25508,
+      "string": "__stack_chk_fail"
+    },
+    {
+      "offset": 25525,
+      "string": "apk_pkg_cmp_display"
+    },
+    {
+      "offset": 25545,
+      "string": "fnmatch"
+    },
+    {
+      "offset": 25553,
+      "string": "strlen"
+    },
+    {
+      "offset": 25560,
+      "string": "apk_blob_push_blob"
+    },
+    {
+      "offset": 25579,
+      "string": "apk_blob_push_hexdump"
+    },
+    {
+      "offset": 25601,
+      "string": "apk_blob_compare"
+    },
+    {
+      "offset": 25618,
+      "string": "apk_blob_hash_seed"
+    },
+    {
+      "offset": 25637,
+      "string": "malloc"
+    },
+    {
+      "offset": 25644,
+      "string": "apk_hash_get_hashed"
+    },
+    {
+      "offset": 25664,
+      "string": "apk_hash_insert_hashed"
+    },
+    {
+      "offset": 25687,
+      "string": "apk_atom_get"
+    },
+    {
+      "offset": 25700,
+      "string": "apk_blob_hash"
+    },
+    {
+      "offset": 25714,
+      "string": "strrchr"
+    }
+  ],
+  "strings_truncated": true,
+  "vulnerabilities": [
+    {
+      "offset": 358517,
+      "pattern": "weak crypto",
+      "severity": "medium",
+      "match": "MD5_Init",
+      "context": "MD5_Init",
+      "occurrences": 2
+    },
+    {
+      "offset": 358540,
+      "pattern": "weak crypto",
+      "severity": "medium",
+      "match": "SHA1_Init",
+      "context": "SHA1_Init",
+      "occurrences": 2
+    },
+    {
+      "offset": 859339,
+      "pattern": "weak crypto",
+      "severity": "medium",
+      "match": "RC4",
+      "context": "RC4(128)",
+      "occurrences": 9
+    },
+    {
+      "offset": 859648,
+      "pattern": "insecure protocol",
+      "severity": "medium",
+      "match": "TLSv1.0",
+      "context": "TLSv1.0",
+      "occurrences": 1
+    },
+    {
+      "offset": 860193,
+      "pattern": "insecure protocol",
+      "severity": "medium",
+      "match": "SSLv3",
+      "context": "SSLv3",
+      "occurrences": 31
+    },
+    {
+      "offset": 860329,
+      "pattern": "insecure protocol",
+      "severity": "medium",
+      "match": "SSLv2",
+      "context": "SSLv2",
+      "occurrences": 1
+    },
+    {
+      "offset": 1306553,
+      "pattern": "weak crypto",
+      "severity": "medium",
+      "match": "DES_cbc",
+      "context": "DES_cbc_cksum",
+      "occurrences": 2
+    },
+    {
+      "offset": 1306751,
+      "pattern": "weak crypto",
+      "severity": "medium",
+      "match": "DES_ecb",
+      "context": "DES_ecb3_encrypt",
+      "occurrences": 3
+    },
+    {
+      "offset": 4380184,
+      "pattern": "weak crypto",
+      "severity": "medium",
+      "match": "MD4",
+      "context": "RSA-MD4",
+      "occurrences": 2
+    },
+    {
+      "offset": 4409723,
+      "pattern": "insecure protocol",
+      "severity": "medium",
+      "match": "sslv3",
+      "context": "sslv3 rollback attack",
+      "occurrences": 1
+    },
+    {
+      "offset": 6943450,
+      "pattern": "sensitive file reference",
+      "severity": "low",
+      "match": "/etc/passwd",
+      "context": "/etc/passwd",
+      "occurrences": 3
+    },
+    {
+      "offset": 6943480,
+      "pattern": "sensitive file reference",
+      "severity": "low",
+      "match": "/etc/shadow",
+      "context": "/etc/shadow",
+      "occurrences": 5
+    }
+  ],
+  "components": [
+    {
+      "name": "BusyBox",
+      "version": "1.37.0",
+      "update": null,
+      "evidence": "syslogd started: BusyBox v1.37.0",
+      "evidence_source": "version-string",
+      "offset": 6973777,
+      "sightings": 2,
+      "cpe": "cpe:2.3:a:busybox:busybox:1.37.0:*:*:*:*:*:*:*"
+    },
+    {
+      "name": "OpenSSL",
+      "version": "3.3.7",
+      "update": null,
+      "evidence": "OpenSSL 3.3.7 7 Apr 2026",
+      "evidence_source": "version-string",
+      "offset": 4368981,
+      "sightings": 1,
+      "cpe": "cpe:2.3:a:openssl:openssl:3.3.7:*:*:*:*:*:*:*"
+    },
+    {
+      "name": "zlib",
+      "version": "1.3.2",
+      "update": null,
+      "evidence": "./usr/lib/libz.so.1.3.2",
+      "evidence_source": "version-string",
+      "offset": 194560,
+      "sightings": 3,
+      "cpe": "cpe:2.3:a:zlib:zlib:1.3.2:*:*:*:*:*:*:*"
+    }
+  ],
+  "cve_findings": [
+    {
+      "id": "CVE-2025-60876",
+      "description": "BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).",
+      "published": "2025-11-10T20:15:48.683",
+      "modified": "2026-06-17T09:50:10.330",
+      "cvss": {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+      },
+      "severity": "medium",
+      "references": [
+        "https://gist.github.com/subyumatest/41554af6a72aedaacaec026adc311092",
+        "https://lists.busybox.net/pipermail/busybox/attachments/20250823/ccdc96ef/attachment-0001.htm",
+        "https://lists.busybox.net/pipermail/busybox/attachments/20250828/e7f90492/attachment.htm",
+        "https://cert-portal.siemens.com/productcert/html/ssa-253495.html"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60876",
+      "component": "BusyBox",
+      "component_version": "1.37.0",
+      "match_basis": {
+        "cpe": "cpe:2.3:a:busybox:busybox:1.37.0:*:*:*:*:*:*:*",
+        "evidence": "syslogd started: BusyBox v1.37.0",
+        "evidence_source": "version-string",
+        "offset": 6973777
+      }
+    },
+    {
+      "id": "CVE-2025-46394",
+      "description": "In tar in BusyBox through 1.37.0, a TAR archive can have filenames hidden from a listing through the use of terminal escape sequences.",
+      "published": "2025-04-23T16:15:48.713",
+      "modified": "2026-06-17T09:26:20.320",
+      "cvss": {
+        "version": "3.1",
+        "score": 3.2,
+        "severity": "LOW",
+        "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:N"
+      },
+      "severity": "low",
+      "references": [
+        "https://bugs.busybox.net/show_bug.cgi?id=16018",
+        "https://www.busybox.net",
+        "https://www.busybox.net/downloads/",
+        "http://www.openwall.com/lists/oss-security/2025/04/23/5",
+        "http://www.openwall.com/lists/oss-security/2025/04/24/3"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46394",
+      "component": "BusyBox",
+      "component_version": "1.37.0",
+      "match_basis": {
+        "cpe": "cpe:2.3:a:busybox:busybox:1.37.0:*:*:*:*:*:*:*",
+        "evidence": "syslogd started: BusyBox v1.37.0",
+        "evidence_source": "version-string",
+        "offset": 6973777
+      }
+    },
+    {
+      "id": "CVE-2019-0190",
+      "description": "A bug exists in the way mod_ssl handled client renegotiations. A remote attacker could send a carefully crafted request that would cause mod_ssl to enter a loop leading to a denial of service. This bug can be only triggered with Apache HTTP Server version 2.4.37 when using OpenSSL version 1.1.1 or later, due to an interaction in changes to handling of renegotiation attempts.",
+      "published": "2019-01-30T22:29:00.497",
+      "modified": "2026-06-17T02:07:54.847",
+      "cvss": {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      },
+      "severity": "high",
+      "references": [
+        "http://www.securityfocus.com/bid/106743",
+        "https://httpd.apache.org/security/vulnerabilities_24.html",
+        "https://lists.apache.org/thread.html/56c2e7cc9deb1c12a843d0dc251ea7fd3e7e80293cde02fcd65286ba%40%3Ccvs.httpd.apache.org%3E",
+        "https://lists.apache.org/thread.html/84a3714f0878781f6ed84473d1a503d2cc382277e100450209231830%40%3Ccvs.httpd.apache.org%3E",
+        "https://lists.apache.org/thread.html/r03ee478b3dda3e381fd6189366fa7af97c980d2f602846eef935277d%40%3Ccvs.httpd.apache.org%3E"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-0190",
+      "component": "OpenSSL",
+      "component_version": "3.3.7",
+      "match_basis": {
+        "cpe": "cpe:2.3:a:openssl:openssl:3.3.7:*:*:*:*:*:*:*",
+        "evidence": "OpenSSL 3.3.7 7 Apr 2026",
+        "evidence_source": "version-string",
+        "offset": 4368981
+      }
+    },
+    {
+      "id": "CVE-2009-1390",
+      "description": "Mutt 1.5.19, when linked against (1) OpenSSL (mutt_ssl.c) or (2) GnuTLS (mutt_ssl_gnutls.c), allows connections when only one TLS certificate in the chain is accepted instead of verifying the entire chain, which allows remote attackers to spoof trusted servers via a man-in-the-middle attack.",
+      "published": "2009-06-16T21:00:00.343",
+      "modified": "2026-06-16T23:07:11.243",
+      "cvss": {
+        "version": "2.0",
+        "score": 6.8,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+      },
+      "severity": "medium",
+      "references": [
+        "http://dev.mutt.org/hg/mutt/rev/64bf199c8d8a",
+        "http://dev.mutt.org/hg/mutt/rev/8f11dd00c770",
+        "http://www.openwall.com/lists/oss-security/2009/06/10/2",
+        "http://www.securityfocus.com/bid/35288",
+        "https://exchange.xforce.ibmcloud.com/vulnerabilities/51068"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2009-1390",
+      "component": "OpenSSL",
+      "component_version": "3.3.7",
+      "match_basis": {
+        "cpe": "cpe:2.3:a:openssl:openssl:3.3.7:*:*:*:*:*:*:*",
+        "evidence": "OpenSSL 3.3.7 7 Apr 2026",
+        "evidence_source": "version-string",
+        "offset": 4368981
+      }
+    },
+    {
+      "id": "CVE-2009-3765",
+      "description": "mutt_ssl.c in mutt 1.5.19 and 1.5.20, when OpenSSL is used, does not properly handle a '\\0' character in a domain name in the subject's Common Name (CN) field of an X.509 certificate, which allows man-in-the-middle attackers to spoof arbitrary SSL servers via a crafted certificate issued by a legitimate Certification Authority, a related issue to CVE-2009-2408.",
+      "published": "2009-10-23T19:30:00.203",
+      "modified": "2026-06-16T23:12:18.997",
+      "cvss": {
+        "version": "2.0",
+        "score": 6.8,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+      },
+      "severity": "medium",
+      "references": [
+        "http://dev.mutt.org/trac/changeset/6016:dc09812e63a3/mutt_ssl.c",
+        "http://lists.opensuse.org/opensuse-security-announce/2009-10/msg00001.html",
+        "http://marc.info/?l=oss-security&m=125198917018936&w=2",
+        "http://marc.info/?l=oss-security&m=125369675820512&w=2",
+        "http://dev.mutt.org/trac/changeset/6016:dc09812e63a3/mutt_ssl.c"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2009-3765",
+      "component": "OpenSSL",
+      "component_version": "3.3.7",
+      "match_basis": {
+        "cpe": "cpe:2.3:a:openssl:openssl:3.3.7:*:*:*:*:*:*:*",
+        "evidence": "OpenSSL 3.3.7 7 Apr 2026",
+        "evidence_source": "version-string",
+        "offset": 4368981
+      }
+    },
+    {
+      "id": "CVE-2009-3766",
+      "description": "mutt_ssl.c in mutt 1.5.16 and other versions before 1.5.19, when OpenSSL is used, does not verify the domain name in the subject's Common Name (CN) field of an X.509 certificate, which allows man-in-the-middle attackers to spoof SSL servers via an arbitrary valid certificate.",
+      "published": "2009-10-23T19:30:00.233",
+      "modified": "2026-06-16T23:12:19.117",
+      "cvss": {
+        "version": "2.0",
+        "score": 6.8,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+      },
+      "severity": "medium",
+      "references": [
+        "http://dev.mutt.org/trac/ticket/3087",
+        "http://marc.info/?l=oss-security&m=125198917018936&w=2",
+        "http://www.openwall.com/lists/oss-security/2009/10/26/1",
+        "http://dev.mutt.org/trac/ticket/3087",
+        "http://marc.info/?l=oss-security&m=125198917018936&w=2"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2009-3766",
+      "component": "OpenSSL",
+      "component_version": "3.3.7",
+      "match_basis": {
+        "cpe": "cpe:2.3:a:openssl:openssl:3.3.7:*:*:*:*:*:*:*",
+        "evidence": "OpenSSL 3.3.7 7 Apr 2026",
+        "evidence_source": "version-string",
+        "offset": 4368981
+      }
+    },
+    {
+      "id": "CVE-2009-3767",
+      "description": "libraries/libldap/tls_o.c in OpenLDAP 2.2 and 2.4, and possibly other versions, when OpenSSL is used, does not properly handle a '\\0' character in a domain name in the subject's Common Name (CN) field of an X.509 certificate, which allows man-in-the-middle attackers to spoof arbitrary SSL servers via a crafted certificate issued by a legitimate Certification Authority, a related issue to CVE-2009-2408.",
+      "published": "2009-10-23T19:30:00.250",
+      "modified": "2026-06-16T23:12:19.243",
+      "cvss": {
+        "version": "2.0",
+        "score": 4.3,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N"
+      },
+      "severity": "medium",
+      "references": [
+        "http://lists.apple.com/archives/security-announce/2009/Nov/msg00000.html",
+        "http://lists.fedoraproject.org/pipermail/package-announce/2010-March/036138.html",
+        "http://lists.opensuse.org/opensuse-security-announce/2009-10/msg00001.html",
+        "http://marc.info/?l=oss-security&m=125198917018936&w=2",
+        "http://marc.info/?l=oss-security&m=125369675820512&w=2"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2009-3767",
+      "component": "OpenSSL",
+      "component_version": "3.3.7",
+      "match_basis": {
+        "cpe": "cpe:2.3:a:openssl:openssl:3.3.7:*:*:*:*:*:*:*",
+        "evidence": "OpenSSL 3.3.7 7 Apr 2026",
+        "evidence_source": "version-string",
+        "offset": 4368981
+      }
+    }
+  ],
+  "cve_status": {
+    "components_queried": 3,
+    "components_with_versions": 3,
+    "components_without_versions": 0,
+    "errors": []
+  }
+}

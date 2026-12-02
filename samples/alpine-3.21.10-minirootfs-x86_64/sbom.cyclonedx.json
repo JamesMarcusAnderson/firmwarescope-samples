@@ -1,0 +1,109 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:f1aca198-ecc5-4e4c-b3da-cd811966d939",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T07:09:24Z",
+    "tools": [
+      {
+        "vendor": "James Marcus Anderson",
+        "name": "firmwarescope",
+        "version": "1.0.0"
+      }
+    ],
+    "component": {
+      "type": "firmware",
+      "bom-ref": "ce15f1c2-b25f-5194-8f58-028b0d2543b6",
+      "name": "alpine-minirootfs-3.21.10-x86_64.tar",
+      "properties": [
+        {
+          "name": "firmwarescope:format",
+          "value": "raw"
+        },
+        {
+          "name": "firmwarescope:size-bytes",
+          "value": "8089600"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "Component-fingerprint-based SBOM: components were identified from ELF dynamic-section libraries and version-banner strings in the firmware image. This tool version does not extract filesystems, so the inventory is limited to components that leave such a trace. It is not a full extracted-filesystem SBOM."
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "firmwarescope:sbom-scope",
+        "value": "Component-fingerprint-based SBOM: components were identified from ELF dynamic-section libraries and version-banner strings in the firmware image. This tool version does not extract filesystems, so the inventory is limited to components that leave such a trace. It is not a full extracted-filesystem SBOM."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "e8b5e663-c8f6-5417-a83e-1fb566b43f27",
+      "name": "BusyBox",
+      "purl": "pkg:generic/busybox@1.37.0",
+      "properties": [
+        {
+          "name": "firmwarescope:evidence",
+          "value": "syslogd started: BusyBox v1.37.0"
+        },
+        {
+          "name": "firmwarescope:evidence-source",
+          "value": "version-string"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "component-fingerprint-based"
+        }
+      ],
+      "version": "1.37.0",
+      "cpe": "cpe:2.3:a:busybox:busybox:1.37.0:*:*:*:*:*:*:*"
+    },
+    {
+      "type": "library",
+      "bom-ref": "3831afb2-8797-5e3a-9577-055311168128",
+      "name": "OpenSSL",
+      "purl": "pkg:generic/openssl@3.3.7",
+      "properties": [
+        {
+          "name": "firmwarescope:evidence",
+          "value": "OpenSSL 3.3.7 7 Apr 2026"
+        },
+        {
+          "name": "firmwarescope:evidence-source",
+          "value": "version-string"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "component-fingerprint-based"
+        }
+      ],
+      "version": "3.3.7",
+      "cpe": "cpe:2.3:a:openssl:openssl:3.3.7:*:*:*:*:*:*:*"
+    },
+    {
+      "type": "library",
+      "bom-ref": "a13e2538-515d-506c-94a0-78a5d62b70a3",
+      "name": "zlib",
+      "purl": "pkg:generic/zlib@1.3.2",
+      "properties": [
+        {
+          "name": "firmwarescope:evidence",
+          "value": "./usr/lib/libz.so.1.3.2"
+        },
+        {
+          "name": "firmwarescope:evidence-source",
+          "value": "version-string"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "component-fingerprint-based"
+        }
+      ],
+      "version": "1.3.2",
+      "cpe": "cpe:2.3:a:zlib:zlib:1.3.2:*:*:*:*:*:*:*"
+    }
+  ]
+}
