@@ -1,0 +1,12 @@
+# Extracted / scratch files — the checked-in archives are the samples.
+*.img
+*.tar
+*.deb
+.deb-extract/
+.peek/
+.scan-tmp/
+# Fresh scan outputs (produced by scan.sh, compared against the goldens).
+fresh-report.json
+fresh-report.html
+fresh-sbom.cyclonedx.json
+fresh-sbom.spdx.json
