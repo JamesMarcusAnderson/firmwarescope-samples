@@ -1,0 +1,16 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "firmwarescope SBOM for OVMF_CODE_4M.fd",
+  "documentNamespace": "https://firmwarescope.invalid/spdx/e16b7bd9-9bb9-4fde-bc9c-8d993cb65a06",
+  "comment": "Component-fingerprint-based SBOM: components were identified from ELF dynamic-section libraries and version-banner strings in the firmware image. This tool version does not extract filesystems, so the inventory is limited to components that leave such a trace. It is not a full extracted-filesystem SBOM.",
+  "creationInfo": {
+    "created": "2026-12-02T07:09:24Z",
+    "creators": [
+      "Tool: firmwarescope-1.0.0"
+    ]
+  },
+  "packages": [],
+  "relationships": []
+}

@@ -1,0 +1,42 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:08cb89bb-f0d9-429e-b1e5-a096cf1f2d30",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T07:09:24Z",
+    "tools": [
+      {
+        "vendor": "James Marcus Anderson",
+        "name": "firmwarescope",
+        "version": "1.0.0"
+      }
+    ],
+    "component": {
+      "type": "firmware",
+      "bom-ref": "424b6b0a-2a3a-548f-8d49-2e7024a07643",
+      "name": "OVMF_CODE_4M.fd",
+      "properties": [
+        {
+          "name": "firmwarescope:format",
+          "value": "raw"
+        },
+        {
+          "name": "firmwarescope:size-bytes",
+          "value": "3653632"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "Component-fingerprint-based SBOM: components were identified from ELF dynamic-section libraries and version-banner strings in the firmware image. This tool version does not extract filesystems, so the inventory is limited to components that leave such a trace. It is not a full extracted-filesystem SBOM."
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "firmwarescope:sbom-scope",
+        "value": "Component-fingerprint-based SBOM: components were identified from ELF dynamic-section libraries and version-banner strings in the firmware image. This tool version does not extract filesystems, so the inventory is limited to components that leave such a trace. It is not a full extracted-filesystem SBOM."
+      }
+    ]
+  },
+  "components": []
+}

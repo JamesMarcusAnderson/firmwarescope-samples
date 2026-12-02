@@ -1,0 +1,835 @@
+{
+  "file": "OVMF_CODE_4M.fd",
+  "tool": {
+    "name": "firmwarescope",
+    "version": "1.0.0"
+  },
+  "scanned_at": "2026-12-02T07:09:24Z",
+  "identify": {
+    "format": "raw",
+    "chip_markers": [],
+    "size": 3653632,
+    "marker_scan_bytes": 65536
+  },
+  "limits": [
+    "No filesystem extraction: compressed or packed parts of the image (SquashFS, gzip, xz, \u2026) are identified, not unpacked, so components inside them are only visible if their strings or banners leak into the raw image.",
+    "The SBOM is component-fingerprint-based: it lists components found via ELF dynamic-section libraries and version-banner strings. It is not a full inventory of an extracted filesystem.",
+    "CVE findings are version matches against public NVD data. A CVE listed for a component version means that version is recorded as affected; it does not prove the vulnerable code path is reachable in this firmware.",
+    "Pattern findings are string matches. Every finding shows its evidence \u2014 check the evidence in context before acting.",
+    "Chip markers are searched in the first 64 KiB only; the window actually scanned is reported in the output."
+  ],
+  "sections": null,
+  "strings_found": 18032,
+  "strings": [
+    {
+      "offset": 40,
+      "string": "_FVH"
+    },
+    {
+      "offset": 99,
+      "string": "H|p-G"
+    },
+    {
+      "offset": 242,
+      "string": "0^7?"
+    },
+    {
+      "offset": 263,
+      "string": "B.T2q"
+    },
+    {
+      "offset": 301,
+      "string": "X\\}J^wd"
+    },
+    {
+      "offset": 538,
+      "string": "++O["
+    },
+    {
+      "offset": 606,
+      "string": "@VK;"
+    },
+    {
+      "offset": 650,
+      "string": "G:R("
+    },
+    {
+      "offset": 670,
+      "string": "V7[1"
+    },
+    {
+      "offset": 707,
+      "string": "/Y.j."
+    },
+    {
+      "offset": 767,
+      "string": "/u+f7g"
+    },
+    {
+      "offset": 778,
+      "string": "HR\\x"
+    },
+    {
+      "offset": 848,
+      "string": ":jNG"
+    },
+    {
+      "offset": 935,
+      "string": "KFo,W="
+    },
+    {
+      "offset": 991,
+      "string": "~%qJ"
+    },
+    {
+      "offset": 1151,
+      "string": "<`23"
+    },
+    {
+      "offset": 1158,
+      "string": "PU&iU"
+    },
+    {
+      "offset": 1165,
+      "string": ".-Jj"
+    },
+    {
+      "offset": 1285,
+      "string": "IO>L"
+    },
+    {
+      "offset": 1329,
+      "string": "&4!3~"
+    },
+    {
+      "offset": 1361,
+      "string": "kE8a~"
+    },
+    {
+      "offset": 1541,
+      "string": "h]o\""
+    },
+    {
+      "offset": 1662,
+      "string": "uGq "
+    },
+    {
+      "offset": 1825,
+      "string": "\\G}9"
+    },
+    {
+      "offset": 1927,
+      "string": "#i02"
+    },
+    {
+      "offset": 1932,
+      "string": "K-KX"
+    },
+    {
+      "offset": 2188,
+      "string": "jr*-"
+    },
+    {
+      "offset": 2272,
+      "string": "(!xq"
+    },
+    {
+      "offset": 2315,
+      "string": "\"?|,"
+    },
+    {
+      "offset": 2431,
+      "string": "Nj+dL"
+    },
+    {
+      "offset": 2445,
+      "string": "%EFsO"
+    },
+    {
+      "offset": 2494,
+      "string": "dPd$"
+    },
+    {
+      "offset": 2508,
+      "string": "E\"Rk"
+    },
+    {
+      "offset": 2625,
+      "string": "h)> "
+    },
+    {
+      "offset": 2666,
+      "string": "huf,"
+    },
+    {
+      "offset": 2703,
+      "string": "K+oF"
+    },
+    {
+      "offset": 2710,
+      "string": ".zhS"
+    },
+    {
+      "offset": 2758,
+      "string": "g:,r"
+    },
+    {
+      "offset": 2985,
+      "string": "o>5Xw\""
+    },
+    {
+      "offset": 3236,
+      "string": "`Ud5}"
+    },
+    {
+      "offset": 3279,
+      "string": "MQ;Q"
+    },
+    {
+      "offset": 3329,
+      "string": "~xW9V)I"
+    },
+    {
+      "offset": 3371,
+      "string": ">ve;sa"
+    },
+    {
+      "offset": 3554,
+      "string": "!X,o"
+    },
+    {
+      "offset": 3873,
+      "string": "B]bC"
+    },
+    {
+      "offset": 3884,
+      "string": "~v64"
+    },
+    {
+      "offset": 3903,
+      "string": "6EJ7"
+    },
+    {
+      "offset": 4343,
+      "string": "INC}"
+    },
+    {
+      "offset": 4498,
+      "string": "P{.Ov"
+    },
+    {
+      "offset": 4522,
+      "string": "'z}#D"
+    },
+    {
+      "offset": 4562,
+      "string": "7<d{"
+    },
+    {
+      "offset": 4601,
+      "string": "fisQ"
+    },
+    {
+      "offset": 4609,
+      "string": "#T\"6"
+    },
+    {
+      "offset": 4675,
+      "string": "NbCS9"
+    },
+    {
+      "offset": 4748,
+      "string": "8i`LaQy"
+    },
+    {
+      "offset": 4831,
+      "string": "vF0.D"
+    },
+    {
+      "offset": 4888,
+      "string": "3}>VFJ"
+    },
+    {
+      "offset": 5012,
+      "string": ".eZM"
+    },
+    {
+      "offset": 5038,
+      "string": "MX;r"
+    },
+    {
+      "offset": 5043,
+      "string": "Ztk2;"
+    },
+    {
+      "offset": 5199,
+      "string": "XZ;/"
+    },
+    {
+      "offset": 5269,
+      "string": "-eQr"
+    },
+    {
+      "offset": 5291,
+      "string": ".f0:u"
+    },
+    {
+      "offset": 5310,
+      "string": "ov?P"
+    },
+    {
+      "offset": 5407,
+      "string": "ZyALW"
+    },
+    {
+      "offset": 5503,
+      "string": "-;if"
+    },
+    {
+      "offset": 5673,
+      "string": ",l@m"
+    },
+    {
+      "offset": 5705,
+      "string": ".]a-"
+    },
+    {
+      "offset": 5795,
+      "string": "WYc!"
+    },
+    {
+      "offset": 5800,
+      "string": "wX%r"
+    },
+    {
+      "offset": 5840,
+      "string": "HtuN"
+    },
+    {
+      "offset": 5854,
+      "string": "@u(1"
+    },
+    {
+      "offset": 5888,
+      "string": "ExU,"
+    },
+    {
+      "offset": 5922,
+      "string": "}stX"
+    },
+    {
+      "offset": 6000,
+      "string": "eznU"
+    },
+    {
+      "offset": 6416,
+      "string": "A$uYP"
+    },
+    {
+      "offset": 6464,
+      "string": "06vS"
+    },
+    {
+      "offset": 6549,
+      "string": "!jD_"
+    },
+    {
+      "offset": 6574,
+      "string": "G/#_"
+    },
+    {
+      "offset": 6669,
+      "string": "eL}3C"
+    },
+    {
+      "offset": 6722,
+      "string": "Xd02e<"
+    },
+    {
+      "offset": 6737,
+      "string": "cU)G"
+    },
+    {
+      "offset": 6895,
+      "string": "8sEP"
+    },
+    {
+      "offset": 6990,
+      "string": "B[(z"
+    },
+    {
+      "offset": 7100,
+      "string": "{Lk~"
+    },
+    {
+      "offset": 7124,
+      "string": "1r+3"
+    },
+    {
+      "offset": 7129,
+      "string": "T<)h"
+    },
+    {
+      "offset": 7177,
+      "string": "%@>8"
+    },
+    {
+      "offset": 7192,
+      "string": "/^NUi"
+    },
+    {
+      "offset": 7468,
+      "string": "?y#;"
+    },
+    {
+      "offset": 7557,
+      "string": "Ktu(Z"
+    },
+    {
+      "offset": 7626,
+      "string": "B;N "
+    },
+    {
+      "offset": 7685,
+      "string": "X4&]"
+    },
+    {
+      "offset": 7726,
+      "string": ",n**"
+    },
+    {
+      "offset": 7785,
+      "string": ".p7T"
+    },
+    {
+      "offset": 7809,
+      "string": "~3-(z"
+    },
+    {
+      "offset": 7878,
+      "string": "\\[k>"
+    },
+    {
+      "offset": 7909,
+      "string": "T@ r"
+    },
+    {
+      "offset": 8324,
+      "string": "/:(KY"
+    },
+    {
+      "offset": 8423,
+      "string": "4Eox"
+    },
+    {
+      "offset": 8462,
+      "string": "FJY#Q"
+    },
+    {
+      "offset": 8740,
+      "string": "+)s|p"
+    },
+    {
+      "offset": 8780,
+      "string": "\\r5_"
+    },
+    {
+      "offset": 8795,
+      "string": "sr2c"
+    },
+    {
+      "offset": 8874,
+      "string": "9hwN$"
+    },
+    {
+      "offset": 8911,
+      "string": "\"RZw"
+    },
+    {
+      "offset": 9157,
+      "string": "!Y=jlb"
+    },
+    {
+      "offset": 9165,
+      "string": "'$Mb"
+    },
+    {
+      "offset": 9191,
+      "string": "\\FJ9tY4"
+    },
+    {
+      "offset": 9209,
+      "string": "]T~kD$_"
+    },
+    {
+      "offset": 9227,
+      "string": "9<mu"
+    },
+    {
+      "offset": 9305,
+      "string": "-C8@"
+    },
+    {
+      "offset": 9325,
+      "string": "0J!k+v+"
+    },
+    {
+      "offset": 9454,
+      "string": "-mdJ."
+    },
+    {
+      "offset": 9479,
+      "string": "%wn!"
+    },
+    {
+      "offset": 9506,
+      "string": "+lxIw6"
+    },
+    {
+      "offset": 9565,
+      "string": "J8m-"
+    },
+    {
+      "offset": 9583,
+      "string": "l+60"
+    },
+    {
+      "offset": 9589,
+      "string": "Qx_~w"
+    },
+    {
+      "offset": 9613,
+      "string": "`#V}"
+    },
+    {
+      "offset": 9648,
+      "string": "9gvA"
+    },
+    {
+      "offset": 9679,
+      "string": "s#K$"
+    },
+    {
+      "offset": 9743,
+      "string": "H]ZXC"
+    },
+    {
+      "offset": 9768,
+      "string": "#J+/"
+    },
+    {
+      "offset": 10161,
+      "string": "4[jM"
+    },
+    {
+      "offset": 10211,
+      "string": "KF<S+"
+    },
+    {
+      "offset": 10298,
+      "string": "lC2u"
+    },
+    {
+      "offset": 10417,
+      "string": "OQuO"
+    },
+    {
+      "offset": 10512,
+      "string": "]^X?"
+    },
+    {
+      "offset": 10667,
+      "string": "G!D:"
+    },
+    {
+      "offset": 10675,
+      "string": "Tl o2Eu"
+    },
+    {
+      "offset": 10768,
+      "string": "'Vy)"
+    },
+    {
+      "offset": 10829,
+      "string": "_DJ&|O"
+    },
+    {
+      "offset": 10847,
+      "string": "m(Hs$("
+    },
+    {
+      "offset": 10981,
+      "string": "g4&["
+    },
+    {
+      "offset": 11074,
+      "string": "iw,-O"
+    },
+    {
+      "offset": 11168,
+      "string": "GQn23?"
+    },
+    {
+      "offset": 11253,
+      "string": ")i_h[#6q"
+    },
+    {
+      "offset": 11268,
+      "string": ";u!P"
+    },
+    {
+      "offset": 11401,
+      "string": "`a?)"
+    },
+    {
+      "offset": 11435,
+      "string": "(Yr%"
+    },
+    {
+      "offset": 11470,
+      "string": " NQlAs"
+    },
+    {
+      "offset": 11534,
+      "string": "IYlh"
+    },
+    {
+      "offset": 11575,
+      "string": "' 5C\"?"
+    },
+    {
+      "offset": 11616,
+      "string": ",S->"
+    },
+    {
+      "offset": 11650,
+      "string": "[L_&"
+    },
+    {
+      "offset": 11729,
+      "string": "mOiU"
+    },
+    {
+      "offset": 11969,
+      "string": "MHso9:"
+    },
+    {
+      "offset": 11981,
+      "string": "a=t0u`"
+    },
+    {
+      "offset": 12038,
+      "string": "s^gulAK\""
+    },
+    {
+      "offset": 12184,
+      "string": "(#{j6("
+    },
+    {
+      "offset": 12248,
+      "string": "CV15,"
+    },
+    {
+      "offset": 12316,
+      "string": "(+ft"
+    },
+    {
+      "offset": 12426,
+      "string": "in\\5"
+    },
+    {
+      "offset": 12438,
+      "string": "\"oa`{"
+    },
+    {
+      "offset": 12485,
+      "string": "d5/8"
+    },
+    {
+      "offset": 12520,
+      "string": "S$GY"
+    },
+    {
+      "offset": 12551,
+      "string": "X-Lk"
+    },
+    {
+      "offset": 12594,
+      "string": "C53Z"
+    },
+    {
+      "offset": 12601,
+      "string": "/Ie>"
+    },
+    {
+      "offset": 12749,
+      "string": "8{AV"
+    },
+    {
+      "offset": 12816,
+      "string": "k}j[I"
+    },
+    {
+      "offset": 12892,
+      "string": "463t6"
+    },
+    {
+      "offset": 13050,
+      "string": "m>i."
+    },
+    {
+      "offset": 13249,
+      "string": "b6_Rz"
+    },
+    {
+      "offset": 13291,
+      "string": "xcUG"
+    },
+    {
+      "offset": 13372,
+      "string": "e,7A"
+    },
+    {
+      "offset": 13380,
+      "string": "?E9m"
+    },
+    {
+      "offset": 13434,
+      "string": "kSqi"
+    },
+    {
+      "offset": 13658,
+      "string": "]G!eg"
+    },
+    {
+      "offset": 13678,
+      "string": "#(~a"
+    },
+    {
+      "offset": 13736,
+      "string": "=],e"
+    },
+    {
+      "offset": 13750,
+      "string": "P[sZ"
+    },
+    {
+      "offset": 13863,
+      "string": "$,khq"
+    },
+    {
+      "offset": 13872,
+      "string": "YR_VWVd}tF"
+    },
+    {
+      "offset": 13888,
+      "string": "qkCH"
+    },
+    {
+      "offset": 13897,
+      "string": "G#Oyl"
+    },
+    {
+      "offset": 14040,
+      "string": "S52Kzm"
+    },
+    {
+      "offset": 14268,
+      "string": "@5Gp"
+    },
+    {
+      "offset": 14344,
+      "string": "m3N$aO"
+    },
+    {
+      "offset": 14403,
+      "string": "3W7z'"
+    },
+    {
+      "offset": 14420,
+      "string": "3LzF=l"
+    },
+    {
+      "offset": 14495,
+      "string": "j K["
+    },
+    {
+      "offset": 14555,
+      "string": "o@g="
+    },
+    {
+      "offset": 14711,
+      "string": "mo9X%"
+    },
+    {
+      "offset": 14906,
+      "string": "h\"=+"
+    },
+    {
+      "offset": 14943,
+      "string": "(=W0&"
+    },
+    {
+      "offset": 14949,
+      "string": " %e1"
+    },
+    {
+      "offset": 15039,
+      "string": "|~MY"
+    },
+    {
+      "offset": 15080,
+      "string": "~{wr"
+    },
+    {
+      "offset": 15103,
+      "string": "{N+1"
+    },
+    {
+      "offset": 15116,
+      "string": "6'#U"
+    },
+    {
+      "offset": 15235,
+      "string": "Fr[cU"
+    },
+    {
+      "offset": 15412,
+      "string": "og 4"
+    },
+    {
+      "offset": 15481,
+      "string": "kwP-"
+    },
+    {
+      "offset": 15526,
+      "string": "P8!X"
+    },
+    {
+      "offset": 15635,
+      "string": "]/}yT[X"
+    },
+    {
+      "offset": 15703,
+      "string": ".2R\"\""
+    },
+    {
+      "offset": 15719,
+      "string": "6IwV9"
+    },
+    {
+      "offset": 15957,
+      "string": ";yYs"
+    }
+  ],
+  "strings_truncated": true,
+  "vulnerabilities": [],
+  "components": [],
+  "cve_findings": [],
+  "cve_status": {
+    "components_queried": 0,
+    "components_with_versions": 0,
+    "components_without_versions": 0,
+    "errors": []
+  }
+}
