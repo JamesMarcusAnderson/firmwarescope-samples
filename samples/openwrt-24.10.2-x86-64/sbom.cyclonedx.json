@@ -1,0 +1,87 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:5e6c8145-6018-49d8-8e90-c20904fb81db",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T07:09:04Z",
+    "tools": [
+      {
+        "vendor": "James Marcus Anderson",
+        "name": "firmwarescope",
+        "version": "1.0.0"
+      }
+    ],
+    "component": {
+      "type": "firmware",
+      "bom-ref": "22a26967-46b7-552a-aa43-04e99cdc9e4e",
+      "name": "openwrt-24.10.2-x86-64-generic-ext4-combined.img",
+      "properties": [
+        {
+          "name": "firmwarescope:format",
+          "value": "raw"
+        },
+        {
+          "name": "firmwarescope:size-bytes",
+          "value": "126353408"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "Component-fingerprint-based SBOM: components were identified from ELF dynamic-section libraries and version-banner strings in the firmware image. This tool version does not extract filesystems, so the inventory is limited to components that leave such a trace. It is not a full extracted-filesystem SBOM."
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "firmwarescope:sbom-scope",
+        "value": "Component-fingerprint-based SBOM: components were identified from ELF dynamic-section libraries and version-banner strings in the firmware image. This tool version does not extract filesystems, so the inventory is limited to components that leave such a trace. It is not a full extracted-filesystem SBOM."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "d0e389b6-9dd6-5719-8692-04776e2eaf1e",
+      "name": "BusyBox",
+      "purl": "pkg:generic/busybox@1.36.1",
+      "properties": [
+        {
+          "name": "firmwarescope:evidence",
+          "value": "BusyBox v1.36.1 (2025-06-23 20:40:36 UTC)"
+        },
+        {
+          "name": "firmwarescope:evidence-source",
+          "value": "version-string"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "component-fingerprint-based"
+        }
+      ],
+      "version": "1.36.1",
+      "cpe": "cpe:2.3:a:busybox:busybox:1.36.1:*:*:*:*:*:*:*"
+    },
+    {
+      "type": "library",
+      "bom-ref": "7251b728-9d12-505e-82ff-37cf492cc262",
+      "name": "mbedTLS",
+      "purl": "pkg:generic/mbedtls@3.6.3",
+      "properties": [
+        {
+          "name": "firmwarescope:evidence",
+          "value": "libmbedcrypto.so.3.6.3"
+        },
+        {
+          "name": "firmwarescope:evidence-source",
+          "value": "version-string"
+        },
+        {
+          "name": "firmwarescope:sbom-scope",
+          "value": "component-fingerprint-based"
+        }
+      ],
+      "version": "3.6.3",
+      "cpe": "cpe:2.3:a:arm:mbed_tls:3.6.3:*:*:*:*:*:*:*"
+    }
+  ]
+}
