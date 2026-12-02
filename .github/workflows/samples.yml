@@ -1,0 +1,43 @@
+name: samples
+
+# Re-scan every sample with the current FirmwareScope release and diff
+# against the golden reports. Fails if a component changes or a golden CVE
+# or pattern finding disappears; new NVD findings are reported, not failed
+# (NVD publishes continuously — see tools/check-goldens.py).
+on:
+  push:
+    paths:
+      - "samples/**"
+      - "tools/**"
+      - ".github/workflows/samples.yml"
+  workflow_dispatch:
+  # Runs on each firmware-security-toolkit release: add a repository_dispatch
+  # or schedule trigger here once the toolkit repo emits release events.
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install FirmwareScope
+        # TODO: point at the real release asset once the toolkit repo
+        # publishes one, e.g.:
+        #   gh release download --repo JamesMarcusAnderson/firmware-security-toolkit \
+        #     --pattern 'firmwarescope-linux-x86_64' --dir /tmp/fs
+        #   chmod +x /tmp/fs/firmwarescope
+        #   echo /tmp/fs >> "$GITHUB_PATH"
+        # Until then this job is a skeleton: it fails loudly instead of
+        # silently passing with no tool installed.
+        run: |
+          echo "firmwarescope release asset not wired up yet — see the TODO in this file"
+          exit 1
+
+      - name: Scan every sample
+        run: |
+          for d in samples/*/; do
+            (cd "$d" && ./scan.sh)
+          done
+
+      - name: Diff against goldens
+        run: python3 tools/check-goldens.py .
