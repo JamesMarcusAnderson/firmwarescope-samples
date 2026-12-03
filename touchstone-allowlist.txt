@@ -1,0 +1,4 @@
+# Touchstone allowlist: interface names the code must speak, with reasons.
+# One entry per line: the name, then the reason it must stay. Entries
+# without a reason are ignored.
+curl curl is the standard command-line download tool the scripts invoke; the identifier names the tool, not another project.
