@@ -24,8 +24,8 @@ python3 ../../tools/check-goldens.py .   # diffs the fresh scan against the gold
 
 `scan.sh` needs `firmwarescope` on your PATH — get it from the
 [firmware-security-toolkit](https://github.com/JamesMarcusAnderson/firmware-security-toolkit)
-release (v1.0.0). The scan takes under 10 seconds per sample once NVD results are
-cached; the first run queries NVD and takes a little longer.
+release (v1.0.0). The first run queries NVD and takes a little longer; later runs use
+the cached NVD results.
 
 ## Samples
 
